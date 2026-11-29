@@ -1,0 +1,140 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #1f2937;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Header styling */
+header {
+  background-color: #144d73;
+  color: #ffffff;
+  padding: 20px 24px;
+  border-radius: 6px;
+  max-width: 900px;
+  margin: 0 auto 16px auto;
+}
+
+header h1 {
+  margin: 0 0 6px 0;
+}
+
+header p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Section containers */
+section, footer {
+  background-color: #ffffff;
+  padding: 18px 24px;
+  border-radius: 6px;
+  max-width: 900px;
+  margin: 0 auto 16px auto;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* Inputs and buttons */
+input[type="text"] {
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  margin: 0 8px;
+}
+
+button {
+  padding: 9px 16px;
+  background-color: #2575b8;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  margin-right: 8px;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #185588;
+}
+
+.arena {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.fighter img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px;
+  background-color: #f8fafc;
+}
+
+.vs {
+  font-weight: bold;
+  font-size: 1.25rem;
+  color: #64748b;
+}
+
+/* Result and scoreboard */
+#result {
+  font-size: 1.1rem;
+  font-weight: bold;
+  min-height: 1.4em;
+}
+
+.scoreboard {
+  font-weight: bold;
+}
+
+/* History table styling */
+#history {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 14px;
+}
+
+#history th,
+#history td {
+  border: 1px solid #cbd5e1;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+#history thead th {
+  background-color: #144d73;
+  color: #ffffff;
+}
+
+#history tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.controls {
+  margin-top: 10px;
+}
+
+#summary {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #475569;
+}
