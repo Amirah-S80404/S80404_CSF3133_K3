@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!-- Error 1 (Line 8): .banner had position: static, preventing .banner-text from positioning relative to the banner; changed to position: relative. -->
+    <!-- Error 2 (Line 12): .banner-text used solid rgb(0, 0, 0) instead of a semi-transparent rgba() background; updated to rgba(0, 0, 0, 0.55). -->
+    <!-- Error 3 (Line 39): getElementsByClassName("slides") used wrong class name; changed to "slide". -->
+    <!-- Error 4 (Line 45): slides[slideIndex] used 1-based slideIndex instead of 0-based slideIndex - 1, causing an out-of-bounds error. -->
+    <!-- Error 5 (Line 46): setTimeout(showSlides(), 3000) invoked showSlides() immediately instead of passing a function reference; changed to setTimeout(showSlides, 3000). -->
+    <!-- Error 6 (Line 51): getElementById("Join") had capital J instead of lowercase "join"; changed to "join". -->
+    <!-- Error 7 (Line 52): if (progress <= 100) allowed progress to increment to 110; changed to if (progress < 100). -->
+    <!-- Error 8 (Line 54): style.width = progress missed "%" unit; changed to progress + "%". -->
+    <!-- Error 9 (Line 58): document.querySelector("collapsible") missed dot class selector; changed to ".collapsible". -->
+    <!-- Error 10 (Line 61): if (panel.style.display = "block") used assignment (=) instead of strict equality (===); changed to panel.style.display === "block". -->
+
+    <!-- Side navigation bar -->
+    <nav class="sidenav" aria-label="Page sections">
+        <a href="#banner-section">Banner</a>
+        <a href="#slideshow-section">Gallery</a>
+        <a href="#registration-section">Volunteer</a>
+        <a href="#faq-section">FAQ</a>
+    </nav>
+
+    <main class="main-content">
+        <!-- Banner section -->
+        <section id="banner-section" class="banner">
+            <img src="banner.jpeg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </section>
+
+        <!-- Automatic slideshow section -->
+        <section id="slideshow-section" class="slideshow-section">
+            <h2>Event Highlights</h2>
+            <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+            <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+            <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+        </section>
+
+        <!-- Volunteer registration progress section -->
+        <section id="registration-section" class="registration-section">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar"></div>
+            </div>
+            <p id="progress-text">0%</p>
+            <p id="status-message" aria-live="polite"></p>
+            <button type="button" id="join">Join as Volunteer</button>
+            <button type="button" id="reset">Reset</button>
+        </section>
+
+        <!-- Frequently Asked Questions section -->
+        <section id="faq-section" class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+
+            <button type="button" class="collapsible">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome.</p></div>
+
+            <button type="button" class="collapsible">Do I need to bring my own equipment?</button>
+            <div class="content"><p>Gloves, trash bags, and planting tools will be provided at the check-in booth.</p></div>
+
+            <button type="button" class="collapsible">Will e-certificates be given to volunteers?</button>
+            <div class="content"><p>Yes, e-certificates and merit points will be issued after attendance verification.</p></div>
+        </section>
+    </main>
+
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>
