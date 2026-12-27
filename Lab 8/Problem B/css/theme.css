@@ -1,0 +1,118 @@
+/* Theme variables and Bootstrap overrides */
+:root {
+  --bs-primary: #6d28d9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  --tz-heading-font: "Space Grotesk", Arial, sans-serif;
+  --tz-accent: #fbbf24;
+  --tz-accent-hover: #f59e0b;
+  --tz-dark: #4c1d95;
+}
+
+/* Typography defaults */
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: var(--tz-heading-font);
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Navigation bar and active link styling */
+.tz-navbar {
+  background-color: var(--tz-dark);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.navbar-nav .nav-link.active {
+  color: var(--tz-accent);
+  font-weight: 600;
+  border-bottom: 2px solid var(--tz-accent);
+}
+
+/* Branded accent button */
+.tz-accent-btn {
+  background-color: var(--tz-accent);
+  border-color: var(--tz-accent);
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.tz-accent-btn:hover,
+.tz-accent-btn:focus {
+  background-color: var(--tz-accent-hover);
+  border-color: var(--tz-accent-hover);
+  color: #111827;
+}
+
+/* Hero section with cover background */
+.tz-hero {
+  background-image: linear-gradient(135deg, rgba(76, 29, 149, 0.94), rgba(30, 27, 75, 0.96));
+  background-size: cover;
+  background-position: center;
+}
+
+.tz-hero-visual {
+  background-color: rgba(15, 23, 42, 0.45);
+}
+
+/* Section headings */
+.tz-section-title {
+  display: inline-block;
+  border-bottom: 3px solid var(--tz-accent);
+  padding-bottom: 0.25rem;
+}
+
+/* Product cards and hover lift */
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.tz-card-thumb {
+  height: 160px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  background-size: cover;
+  background-position: center;
+}
+
+.tz-thumb-mouse {
+  background-image: linear-gradient(135deg, #c4b5fd, #7c3aed);
+}
+
+.tz-thumb-hub {
+  background-image: linear-gradient(135deg, #fbbf24, #9333ea);
+}
+
+.tz-thumb-stand {
+  background-image: linear-gradient(135deg, #93c5fd, #1e1b4b);
+}
+
+/* Footer styling */
+.tz-footer {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer-link {
+  color: #e5e7eb;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: var(--tz-accent);
+  text-decoration: underline;
+}

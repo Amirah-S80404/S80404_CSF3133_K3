@@ -1,0 +1,143 @@
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  --pp-heading-font: "Fraunces", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--bs-body-color);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: var(--pp-heading-font);
+  color: var(--brand-dark);
+}
+
+p {
+  line-height: 1.65;
+}
+
+/* Navbar */
+.pp-navbar {
+  background-color: var(--brand-dark);
+}
+
+.navbar-brand {
+  color: #fff;
+  font-size: 1.25rem;
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus {
+  color: #fff;
+}
+
+.navbar-nav .nav-link.active {
+  color: var(--brand-accent);
+  font-weight: 600;
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+/* Branded accent button & badge */
+.pp-accent-btn {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: var(--brand-dark);
+  font-weight: 600;
+}
+
+.pp-accent-btn:hover,
+.pp-accent-btn:focus {
+  background-color: #e2a432;
+  border-color: #e2a432;
+  color: var(--brand-dark);
+}
+
+.pp-badge-accent {
+  background-color: var(--brand-accent);
+}
+
+/* Hero Carousel */
+.pp-slide {
+  min-height: 460px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.pp-slide-1 {
+  background-image: linear-gradient(120deg, rgba(11, 60, 73, 0.85), rgba(14, 116, 144, 0.72));
+}
+
+.pp-slide-2 {
+  background-image: linear-gradient(120deg, rgba(11, 60, 73, 0.88), rgba(34, 51, 59, 0.78));
+}
+
+.pp-slide-3 {
+  background-image: linear-gradient(120deg, rgba(14, 116, 144, 0.82), rgba(11, 60, 73, 0.9));
+}
+
+.pp-hero-title,
+.pp-hero-text {
+  color: #fff;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* Sections & Cards */
+.pp-sand-section {
+  background-color: var(--brand-sand);
+}
+
+.pp-heading-underline {
+  display: inline-block;
+  border-bottom: 3px solid var(--brand-accent);
+  padding-bottom: 0.3rem;
+}
+
+.pp-featured-card {
+  border-color: var(--brand);
+}
+
+.pp-room-thumb {
+  height: 185px;
+  background-size: cover;
+  background-position: center;
+}
+
+.pp-room-garden {
+  background-image: linear-gradient(135deg, #99d5e3, #0e7490);
+}
+
+.pp-room-sea {
+  background-image: linear-gradient(135deg, #f2b544, #0e7490);
+}
+
+.pp-room-chalet {
+  background-image: linear-gradient(135deg, #b8dce6, #0b3c49);
+}
+
+/* Footer */
+.pp-footer {
+  background-color: var(--brand-dark);
+}
+
+.pp-footer-link {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+}
+
+.pp-footer-link:hover {
+  color: var(--brand-accent);
+  text-decoration: underline;
+}
